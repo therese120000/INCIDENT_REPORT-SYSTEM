@@ -31,11 +31,11 @@
         <aside class="sidebar">
             <div class="sidebar-header">
                 <div class="community-logo">
-                    IRS
+                    <img src="{{ asset('images/pooc-logo.png') }}" alt="Community Logo">
                 </div>
                 <div class="community-name">
-                    <h2>Purok Community</h2>
-                    <span>Barangay Portal</span>
+                    <h2>Barangay Pooc</h2>
+                    <span>Portal</span>
                 </div>
 
             </div>
@@ -383,9 +383,9 @@
     <script src="{{ asset('js/notifications.js') }}"></script>
     <script src="{{ asset('js/currentUser.js')}}"></script>
 
-    <script>
+    <!-- <script>
         window.monthlyReportData = @json($monthlyReportData);
-    </script>
+    </script> -->
     <script src="{{ asset('js/overall-chart.js') }}"></script>
     <script src="{{ asset('js/generate-report.js') }}"></script>
 

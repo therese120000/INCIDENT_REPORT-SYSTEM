@@ -78,7 +78,6 @@ body {
     width: 45px;
     height: 45px;
 
-    background: var(--white);
 
     border-radius: 12px;
 
@@ -88,6 +87,12 @@ body {
 
     font-weight: bold;
     color: var(--primary-dark);
+
+    > img{
+        height: 50px;
+        width: 50px;
+        object-fit: cover;
+    }
 }
 
 .community-name h2 {

@@ -66,10 +66,13 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: var(--white);
   border-radius: 12px;
   color: var(--primary-dark);
   font-weight: bold;
+}
+.community-logo > img {
+  height: 50px;
+  width: 50px;
 }
 
 .community-name h2 {

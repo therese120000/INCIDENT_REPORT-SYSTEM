@@ -17,11 +17,11 @@
         <aside class="sidebar">
             <div class="sidebar-header">
                 <div class="community-logo">
-                    IRS
+                    <img src="{{ asset('images/pooc-logo.png') }}" alt="Community Logo">
                 </div>
 
                 <div class="community-name">
-                    <h2>Purok Community</h2>
+                    <h2>Barangay Pooc</h2>
                     <span>Resident Portal</span>
                 </div>
             </div>
